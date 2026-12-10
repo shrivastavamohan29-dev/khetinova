@@ -1,4 +1,5 @@
 # khetinova
+<<<<<<< HEAD
 
 A new Flutter project.
 
@@ -15,3 +16,6 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+=======
+AI smart farming system
+>>>>>>> cfc46a77bc1ba8fc848ad77863eb205d87ed2a92
