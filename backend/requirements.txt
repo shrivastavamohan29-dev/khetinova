@@ -1,0 +1,41 @@
+# ============================================================
+# AgriNova Backend — Requirements
+# Python 3.11+ required
+# ============================================================
+
+# --- Web Framework ---
+fastapi==0.141.1
+uvicorn[standard]==0.52.4
+
+# --- Database ---
+sqlalchemy==2.0.52
+alembic==1.14.1
+psycopg[binary,pool]==3.3.5
+
+# --- Validation & Settings ---
+pydantic==2.13.5
+pydantic-settings==2.9.1
+email-validator==2.2.0
+python-dotenv==1.1.0
+python-multipart==0.0.20
+
+# --- Security ---
+# Passlib 1.7.4 is not compatible with bcrypt 5.x.
+# Keep bcrypt pinned to 4.3.0.
+passlib[bcrypt]==1.7.4
+bcrypt==4.3.0
+python-jose[cryptography]==3.5.0
+
+# --- HTTP Client ---
+httpx==0.28.1
+
+# --- Logging ---
+python-json-logger==4.2.0
+
+# --- Testing ---
+pytest==8.3.5
+pytest-asyncio==0.24.0
+
+# --- Dev / Code Quality ---
+black==24.10.0
+flake8==7.1.1
